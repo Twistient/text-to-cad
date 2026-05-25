@@ -47,6 +47,13 @@ Default validation sequence:
 7. Created or modified supported artifacts are handed to `$render` for live viewer links when available.
 8. Saved `$render` snapshot packets are run or skipped according to `render-review.md`; when run, every visual concern is followed by a deterministic geometry check before it becomes a validation claim.
 
+In Ply backend runs, validation evidence is persisted as run records, artifact
+records, source policy results, typed CAD tool calls, validation plans, and
+validation check results. The backend may stream model/tool progress through an
+agent harness, but acceptance still comes from these deterministic records. Do
+not convert model narration, tool intent, or a successful source draft into a
+validation claim unless the corresponding persisted check result exists.
+
 ## Reference discovery
 
 Compact facts and planes:

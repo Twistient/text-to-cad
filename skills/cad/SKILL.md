@@ -103,5 +103,6 @@ Load these files only when their trigger applies:
 - `references/supported-exports.md` — secondary STL/3MF/native GLB sidecar workflows.
 - `references/build123d-modeling.md` — build123d modeling patterns, topology, selectors, features, assemblies.
 - `references/repair-loop.md` — diagnosis and repair procedures.
+- `references/ply-backend-runtime.md` — Ply backend harness assumptions, resolved skill context packets, typed CAD tools, source policy, run evidence, and repair evidence expectations.
 
 Final responses should include generated files, CAD Explorer links when `$render` is available, validation actually run, assumptions, and caveats. Use `references/inspection-and-validation.md` for report structure.

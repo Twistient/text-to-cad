@@ -82,6 +82,18 @@ Typical flow:
 curves/paths → sketches/profiles → solids/features → labels → STEP
 ```
 
+Ply backend runs allow normal build123d builder contexts when they stay inside
+the source policy envelope: raw Python source, a top-level `gen_step()`,
+build123d imports, no host filesystem or environment access, no network or
+subprocess calls, and no dynamic code execution. Builder contexts are modeling
+syntax, not validation proof. A source that uses `BuildPart`, `BuildSketch`,
+`BuildLine`, joints, selectors, or explicit `Location` transforms still has to
+pass source policy, STEP generation, import, topology inspection, and targeted
+geometry checks before it is acceptable.
+
+For Ply-specific backend details, including resolved skill context packets and
+typed tool evidence, read `ply-backend-runtime.md`.
+
 ## Primitives
 
 Use canonical primitives when they fit the design intent:

@@ -11,6 +11,15 @@ Read this file when generation, export, inspection, positioning, render review, 
 5. Rerun any dependent validation checks.
 6. Report remaining risk or deliberate deviations.
 
+In Ply backend runs, repair inputs should come from persisted deterministic
+evidence: failed `ValidationCheckResult` rows, source policy violations, typed
+CAD tool calls, generated artifacts, and the previous source package. If STEP
+generation or source policy throws before a STEP exists, treat that throw as a
+repairable validation failure class rather than as an opaque terminal chat
+failure. Repair should cite the relevant skill context files, preserve passing
+checks, change the smallest responsible source section, and rerun the failed
+tool/check path.
+
 ## Failure classes and fixes
 
 ### Source import or syntax failure
